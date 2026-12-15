@@ -95,5 +95,5 @@ echo " "
 echo -e "$red                        ➡$cyan [\e[92m1\e[91m] ابلاغ عن الرقم اباحي"
 echo -e "$red                        ➡$cyan [\e[92m2\e[96m] ابلاغ عن الرقم ارهابي "
 echo -e "$red                        ➡$cyan [\e[92m3\e[97m] ابلاغ عن الرقم "
-echo -e "$red                        ➡$cyan [\e[92m4\e[92m] ابلاغ بقوه الف ""
+echo -e "$red                        ➡$cyan [\e[92m4\e[92m] ابلاغ بقوه الف "
 echo -e "$red   # Hackers-whtasapp
